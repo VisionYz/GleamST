@@ -1,2 +1,2 @@
 # GleamST
-The source code will be released publicly in due course.
+The source code will be publicly released upon publication of this paper.
